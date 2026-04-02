@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color:#dfd0f2;/*#f2c2b9;*/
+    color: black;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+   /* background-image: url("STWRS/bg.jpg.avif");*/
+}
+
+#board{
+    width: min(90vw, 405px);
+    aspect-ratio: 1 / 1;
+    border: 2px solid purple;
+    margin: 0 auto;
+    /*places all the tiles in order so 
+    it doesnt overlap*/
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#board img{
+    width: 20%;
+    aspect-ratio: 1 / 1;
+    border: 0.5px solid lightblue;
+
+}
+
+img {
+    touch-action: manipulation;
+}
+
+#pieces {
+    /*width: min(95vw, 1040px);*/
+    width: min(90vw, 405px);
+    min-height: 160px;
+    border: 2px solid purple;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#pieces img{
+    width: 20%;
+    aspect-ratio: 1 / 1;
+    border: 0.5px solid lightblue;
+
+}
+
+#reset-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: rgb(234, 166, 255);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+#reset-btn:hover {
+    background-color: rgb(159, 15, 161);
+    color: rgb(255, 230, 0);
+}
